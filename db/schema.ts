@@ -1,2 +1,0 @@
-import { sqliteTable, text } from "drizzle-orm/sqlite-core";
-export const inquiries = sqliteTable("inquiries", { id: text("id").primaryKey(), kind: text("kind").notNull(), data: text("data").notNull(), createdAt: text("created_at").notNull() });
